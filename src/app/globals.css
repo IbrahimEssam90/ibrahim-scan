@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cairo: var(--font-cairo), ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #e63946;
+  --color-primary-dark: #d62828;
+  --color-secondary: #f1faee;
+  --color-accent: #a8dadc;
+  --color-dark: #1d3557;
+  --color-light: #f8f9fa;
+  --color-egyptian-green: #007a3d;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1d3557;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-cairo);
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-4 py-2 rounded-md hover:bg-primary-dark transition-colors font-bold;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden border border-gray-100;
+}
